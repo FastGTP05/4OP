@@ -59,13 +59,13 @@ class ConfidenceBall(Widget):
 
     # confidence zones while engaged, top and bottom gradient colors
     if self._confidence_filter.x > 0.5:
-      engaged = (rl.Color(0, 255, 204, 255), rl.Color(0, 255, 38, 255))
+      engaged = (rl.Color(42, 199, 122, 255), rl.Color(23, 134, 68, 255))
     elif self._confidence_filter.x > 0.2:
       engaged = (rl.Color(255, 200, 0, 255), rl.Color(255, 115, 0, 255))
     else:
       engaged = (rl.Color(255, 0, 21, 255), rl.Color(255, 0, 89, 255))
-    override = (rl.Color(255, 255, 255, 255), rl.Color(82, 82, 82, 255))
-    disengaged = (rl.Color(102, 102, 102, 255), rl.Color(26, 26, 26, 255))
+    override = (rl.Color(145, 155, 149, 255), rl.Color(128, 128, 128, 255))
+    disengaged = (rl.Color(24, 144, 255, 255), rl.Color(23, 51, 73, 255))
     top_dot_color, bottom_dot_color = (self._status.color({UIStatus.ENGAGED: e, UIStatus.OVERRIDE: o, UIStatus.DISENGAGED: d})
                                        for e, o, d in zip(engaged, override, disengaged, strict=True))
 

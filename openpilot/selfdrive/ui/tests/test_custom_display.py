@@ -1,4 +1,5 @@
 import unittest
+from itertools import pairwise
 
 from openpilot.selfdrive.ui.onroad.custom_display import lead_labels, path_hsl
 
@@ -13,7 +14,7 @@ class TestCustomDisplay(unittest.TestCase):
       colors = [path_hsl(direction * a) for a in (0, 0.5, 1, 2)]
       self.assertEqual(sorted(c[1] for c in colors), [c[1] for c in colors])
       self.assertEqual(sorted((c[2] for c in colors), reverse=True), [c[2] for c in colors])
-      for a, b in zip(colors, colors[1:]):
+      for a, b in pairwise(colors):
         self.assertGreater(direction * (b[0] - a[0]), 0)
     self.assertEqual(path_hsl(-2), (0, 1, 0.5))
     self.assertEqual(path_hsl(2), (1 / 3, 1, 0.5))

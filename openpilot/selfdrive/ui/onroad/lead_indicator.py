@@ -25,7 +25,9 @@ class LeadIndicator(Widget):
 
     scale = min(1.0, rect.width / 1100, rect.height / 700)
     width, height, margin = 350 * scale, 172 * scale, 36 * scale
-    x = rect.x + rect.width - width - margin
+    # comma four's confidence marker travels along the right edge.
+    right_margin = 50 if rect.height < 500 else margin
+    x = rect.x + rect.width - width - right_margin
     # Driver monitoring occupies the bottom-right on right-hand-drive cars.
     rhd = sm.valid['driverMonitoringState'] and sm['driverMonitoringState'].isRHD
     y = rect.y + rect.height - height - margin - (200 * scale if rhd else 0)
