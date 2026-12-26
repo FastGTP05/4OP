@@ -13,7 +13,7 @@ tests do not replace parked device checks or road validation.
 Installer URL (enter this entire address on the comma):
 
 ```text
-https://github.com/FastGTP05/4OP/releases/download/install/4op
+https://raw.githubusercontent.com/FastGTP05/4OP/installer/4op
 ```
 
 1. Park the vehicle. Connect the comma to reliable power and Wi-Fi.
@@ -36,13 +36,13 @@ at https://comma.ai/setup. Do not attempt driving checks with a build/startup er
 
 ## What the installer does
 
-The release asset starts with comma's official ARM64 nightly installer. The
+The installer starts with comma's official ARM64 nightly installer. The
 reserved repository and branch string fields point to:
 
 - Repository: `https://github.com/FastGTP05/4OP.git`
 - Branch: `4OP`
 
-Executable instructions are unchanged. `4op.json` in the release records both
+Executable instructions are unchanged. `4op.json` on the `installer` branch records both
 the official input and customized output SHA-256 hashes. The reproducible
 preparation script is `tools/release/prepare_4op_installer.py`. The source branch
 contains no precompiled vehicle-control changes. The installer follows the tip
