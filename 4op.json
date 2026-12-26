@@ -1,0 +1,9 @@
+{
+  "source_url": "https://installer.comma.ai/commaai/nightly",
+  "source_device_header": "X-openpilot-device-type: mici",
+  "source_sha256": "1c583c2f40c4b66bc6b7046b9652be39e1e6cdb57c2db1808e81363b928770fd",
+  "installer_sha256": "4ba25d783b18b0a1c116acbd7591a6e0cbd09997ceae79f0659ffe53539053aa",
+  "repository": "https://github.com/FastGTP05/4OP.git",
+  "branch": "4OP",
+  "size": 1477520
+}
