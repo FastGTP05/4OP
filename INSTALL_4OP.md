@@ -8,6 +8,11 @@ This is an **installable development build**, not a comma.ai release or a build
 validated on your physical device. Desktop compilation, graphics checks, and unit
 tests do not replace parked device checks or road validation.
 
+Completed validation: Linux x86-64 minimal build (`scons --minimal`), six display
+unit tests, Ruff lint, native rendering of radar/camera/stale/absent/RHD lead
+panels at 536×240, and comma four main layout initialization. The installer was
+downloaded back from the published URL and its SHA-256 matched `4op.json`.
+
 ## Install
 
 Installer URL (enter this entire address on the comma):

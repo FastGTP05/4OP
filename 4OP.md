@@ -29,8 +29,9 @@ acceleration rate, and overrides acceleration with no lead. It requires a
 separate Ford longitudinal port and closed-loop validation, rather than a UI
 change. Stock openpilot's own coasting remains available as upstream implements it.
 
-Validation: display calculation unit tests, lint, native graphics rendering of
-radar/camera/absent/stale/right-hand-drive cases, and comma four main layout
-initialization. Physical device and onroad validation remain outstanding. This
+Validation: Linux x86-64 `scons --minimal` build, display calculation unit tests,
+lint, native graphics rendering of radar/camera/absent/stale/right-hand-drive
+cases, and comma four main layout initialization. Physical ARM64 device and
+onroad validation remain outstanding. This
 source repository is not a prebuilt device release. See [installation
 instructions](INSTALL_4OP.md) for the comma four development installer.
